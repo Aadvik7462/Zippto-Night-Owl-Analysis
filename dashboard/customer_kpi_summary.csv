@@ -1,0 +1,751 @@
+city,hour_band,week,experiment_group,active_customers,repeat_customers,repeat_rate
+All Cities,All Hour Bands,All Weeks,All Groups,37580,31717,0.8439861628525812
+All Cities,All Hour Bands,All Weeks,control,18698,15773,0.8435661568082148
+All Cities,All Hour Bands,All Weeks,free_delivery,18882,15944,0.8444020760512657
+All Cities,All Hour Bands,2026-W39,All Groups,13960,3741,0.26797994269340975
+All Cities,All Hour Bands,2026-W39,control,6790,1752,0.25802650957290135
+All Cities,All Hour Bands,2026-W39,free_delivery,7170,1989,0.2774058577405858
+All Cities,All Hour Bands,2026-W40,All Groups,15723,4641,0.2951726769700439
+All Cities,All Hour Bands,2026-W40,control,7738,2254,0.29128973895063326
+All Cities,All Hour Bands,2026-W40,free_delivery,7985,2387,0.2989355040701315
+All Cities,All Hour Bands,2026-W41,All Groups,15624,4704,0.3010752688172043
+All Cities,All Hour Bands,2026-W41,control,7712,2302,0.29849585062240663
+All Cities,All Hour Bands,2026-W41,free_delivery,7912,2402,0.30358948432760363
+All Cities,All Hour Bands,2026-W42,All Groups,15565,4575,0.2939286861548346
+All Cities,All Hour Bands,2026-W42,control,7665,2224,0.29015003261578604
+All Cities,All Hour Bands,2026-W42,free_delivery,7900,2351,0.2975949367088608
+All Cities,All Hour Bands,2026-W43,All Groups,15404,4529,0.29401454167748636
+All Cities,All Hour Bands,2026-W43,control,7659,2161,0.2821517169343256
+All Cities,All Hour Bands,2026-W43,free_delivery,7745,2368,0.30574564234990315
+All Cities,All Hour Bands,2026-W44,All Groups,15675,4577,0.291993620414673
+All Cities,All Hour Bands,2026-W44,control,7740,2236,0.28888888888888886
+All Cities,All Hour Bands,2026-W44,free_delivery,7935,2341,0.29502205419029615
+All Cities,All Hour Bands,2026-W45,All Groups,15467,4590,0.2967608456714295
+All Cities,All Hour Bands,2026-W45,control,7602,2228,0.2930807682188898
+All Cities,All Hour Bands,2026-W45,free_delivery,7865,2362,0.3003178639542276
+All Cities,All Hour Bands,2026-W46,All Groups,15502,4488,0.289511030834731
+All Cities,All Hour Bands,2026-W46,control,7728,2218,0.28700828157349895
+All Cities,All Hour Bands,2026-W46,free_delivery,7774,2270,0.29199897092873683
+All Cities,All Hour Bands,2026-W47,All Groups,2974,155,0.05211835911230666
+All Cities,All Hour Bands,2026-W47,control,1481,70,0.04726536124240378
+All Cities,All Hour Bands,2026-W47,free_delivery,1493,85,0.056932350971198926
+All Cities,Night,All Weeks,All Groups,0,0,0.0
+All Cities,Night,All Weeks,control,0,0,0.0
+All Cities,Night,All Weeks,free_delivery,0,0,0.0
+All Cities,Night,2026-W39,All Groups,0,0,0.0
+All Cities,Night,2026-W39,control,0,0,0.0
+All Cities,Night,2026-W39,free_delivery,0,0,0.0
+All Cities,Night,2026-W40,All Groups,0,0,0.0
+All Cities,Night,2026-W40,control,0,0,0.0
+All Cities,Night,2026-W40,free_delivery,0,0,0.0
+All Cities,Night,2026-W41,All Groups,0,0,0.0
+All Cities,Night,2026-W41,control,0,0,0.0
+All Cities,Night,2026-W41,free_delivery,0,0,0.0
+All Cities,Night,2026-W42,All Groups,0,0,0.0
+All Cities,Night,2026-W42,control,0,0,0.0
+All Cities,Night,2026-W42,free_delivery,0,0,0.0
+All Cities,Night,2026-W43,All Groups,0,0,0.0
+All Cities,Night,2026-W43,control,0,0,0.0
+All Cities,Night,2026-W43,free_delivery,0,0,0.0
+All Cities,Night,2026-W44,All Groups,0,0,0.0
+All Cities,Night,2026-W44,control,0,0,0.0
+All Cities,Night,2026-W44,free_delivery,0,0,0.0
+All Cities,Night,2026-W45,All Groups,0,0,0.0
+All Cities,Night,2026-W45,control,0,0,0.0
+All Cities,Night,2026-W45,free_delivery,0,0,0.0
+All Cities,Night,2026-W46,All Groups,0,0,0.0
+All Cities,Night,2026-W46,control,0,0,0.0
+All Cities,Night,2026-W46,free_delivery,0,0,0.0
+All Cities,Night,2026-W47,All Groups,0,0,0.0
+All Cities,Night,2026-W47,control,0,0,0.0
+All Cities,Night,2026-W47,free_delivery,0,0,0.0
+All Cities,Early morning,All Weeks,All Groups,0,0,0.0
+All Cities,Early morning,All Weeks,control,0,0,0.0
+All Cities,Early morning,All Weeks,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W39,All Groups,0,0,0.0
+All Cities,Early morning,2026-W39,control,0,0,0.0
+All Cities,Early morning,2026-W39,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W40,All Groups,0,0,0.0
+All Cities,Early morning,2026-W40,control,0,0,0.0
+All Cities,Early morning,2026-W40,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W41,All Groups,0,0,0.0
+All Cities,Early morning,2026-W41,control,0,0,0.0
+All Cities,Early morning,2026-W41,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W42,All Groups,0,0,0.0
+All Cities,Early morning,2026-W42,control,0,0,0.0
+All Cities,Early morning,2026-W42,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W43,All Groups,0,0,0.0
+All Cities,Early morning,2026-W43,control,0,0,0.0
+All Cities,Early morning,2026-W43,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W44,All Groups,0,0,0.0
+All Cities,Early morning,2026-W44,control,0,0,0.0
+All Cities,Early morning,2026-W44,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W45,All Groups,0,0,0.0
+All Cities,Early morning,2026-W45,control,0,0,0.0
+All Cities,Early morning,2026-W45,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W46,All Groups,0,0,0.0
+All Cities,Early morning,2026-W46,control,0,0,0.0
+All Cities,Early morning,2026-W46,free_delivery,0,0,0.0
+All Cities,Early morning,2026-W47,All Groups,0,0,0.0
+All Cities,Early morning,2026-W47,control,0,0,0.0
+All Cities,Early morning,2026-W47,free_delivery,0,0,0.0
+All Cities,Day,All Weeks,All Groups,0,0,0.0
+All Cities,Day,All Weeks,control,0,0,0.0
+All Cities,Day,All Weeks,free_delivery,0,0,0.0
+All Cities,Day,2026-W39,All Groups,0,0,0.0
+All Cities,Day,2026-W39,control,0,0,0.0
+All Cities,Day,2026-W39,free_delivery,0,0,0.0
+All Cities,Day,2026-W40,All Groups,0,0,0.0
+All Cities,Day,2026-W40,control,0,0,0.0
+All Cities,Day,2026-W40,free_delivery,0,0,0.0
+All Cities,Day,2026-W41,All Groups,0,0,0.0
+All Cities,Day,2026-W41,control,0,0,0.0
+All Cities,Day,2026-W41,free_delivery,0,0,0.0
+All Cities,Day,2026-W42,All Groups,0,0,0.0
+All Cities,Day,2026-W42,control,0,0,0.0
+All Cities,Day,2026-W42,free_delivery,0,0,0.0
+All Cities,Day,2026-W43,All Groups,0,0,0.0
+All Cities,Day,2026-W43,control,0,0,0.0
+All Cities,Day,2026-W43,free_delivery,0,0,0.0
+All Cities,Day,2026-W44,All Groups,0,0,0.0
+All Cities,Day,2026-W44,control,0,0,0.0
+All Cities,Day,2026-W44,free_delivery,0,0,0.0
+All Cities,Day,2026-W45,All Groups,0,0,0.0
+All Cities,Day,2026-W45,control,0,0,0.0
+All Cities,Day,2026-W45,free_delivery,0,0,0.0
+All Cities,Day,2026-W46,All Groups,0,0,0.0
+All Cities,Day,2026-W46,control,0,0,0.0
+All Cities,Day,2026-W46,free_delivery,0,0,0.0
+All Cities,Day,2026-W47,All Groups,0,0,0.0
+All Cities,Day,2026-W47,control,0,0,0.0
+All Cities,Day,2026-W47,free_delivery,0,0,0.0
+All Cities,Late night,All Weeks,All Groups,0,0,0.0
+All Cities,Late night,All Weeks,control,0,0,0.0
+All Cities,Late night,All Weeks,free_delivery,0,0,0.0
+All Cities,Late night,2026-W39,All Groups,0,0,0.0
+All Cities,Late night,2026-W39,control,0,0,0.0
+All Cities,Late night,2026-W39,free_delivery,0,0,0.0
+All Cities,Late night,2026-W40,All Groups,0,0,0.0
+All Cities,Late night,2026-W40,control,0,0,0.0
+All Cities,Late night,2026-W40,free_delivery,0,0,0.0
+All Cities,Late night,2026-W41,All Groups,0,0,0.0
+All Cities,Late night,2026-W41,control,0,0,0.0
+All Cities,Late night,2026-W41,free_delivery,0,0,0.0
+All Cities,Late night,2026-W42,All Groups,0,0,0.0
+All Cities,Late night,2026-W42,control,0,0,0.0
+All Cities,Late night,2026-W42,free_delivery,0,0,0.0
+All Cities,Late night,2026-W43,All Groups,0,0,0.0
+All Cities,Late night,2026-W43,control,0,0,0.0
+All Cities,Late night,2026-W43,free_delivery,0,0,0.0
+All Cities,Late night,2026-W44,All Groups,0,0,0.0
+All Cities,Late night,2026-W44,control,0,0,0.0
+All Cities,Late night,2026-W44,free_delivery,0,0,0.0
+All Cities,Late night,2026-W45,All Groups,0,0,0.0
+All Cities,Late night,2026-W45,control,0,0,0.0
+All Cities,Late night,2026-W45,free_delivery,0,0,0.0
+All Cities,Late night,2026-W46,All Groups,0,0,0.0
+All Cities,Late night,2026-W46,control,0,0,0.0
+All Cities,Late night,2026-W46,free_delivery,0,0,0.0
+All Cities,Late night,2026-W47,All Groups,0,0,0.0
+All Cities,Late night,2026-W47,control,0,0,0.0
+All Cities,Late night,2026-W47,free_delivery,0,0,0.0
+Bengaluru,All Hour Bands,All Weeks,All Groups,12818,10793,0.8420190357310032
+Bengaluru,All Hour Bands,All Weeks,control,6339,5331,0.8409843823946995
+Bengaluru,All Hour Bands,All Weeks,free_delivery,6479,5462,0.8430313319956784
+Bengaluru,All Hour Bands,2026-W39,All Groups,4724,1303,0.2758255715495343
+Bengaluru,All Hour Bands,2026-W39,control,2277,622,0.27316644707949056
+Bengaluru,All Hour Bands,2026-W39,free_delivery,2447,681,0.27829995913363303
+Bengaluru,All Hour Bands,2026-W40,All Groups,5333,1581,0.2964560285017814
+Bengaluru,All Hour Bands,2026-W40,control,2632,747,0.2838145896656535
+Bengaluru,All Hour Bands,2026-W40,free_delivery,2701,834,0.3087745279526101
+Bengaluru,All Hour Bands,2026-W41,All Groups,5278,1576,0.2985979537703676
+Bengaluru,All Hour Bands,2026-W41,control,2554,770,0.3014878621769773
+Bengaluru,All Hour Bands,2026-W41,free_delivery,2724,806,0.2958883994126285
+Bengaluru,All Hour Bands,2026-W42,All Groups,5284,1544,0.2922028766086298
+Bengaluru,All Hour Bands,2026-W42,control,2568,734,0.28582554517133957
+Bengaluru,All Hour Bands,2026-W42,free_delivery,2716,810,0.29823269513991163
+Bengaluru,All Hour Bands,2026-W43,All Groups,5296,1536,0.29003021148036257
+Bengaluru,All Hour Bands,2026-W43,control,2594,727,0.2802621434078643
+Bengaluru,All Hour Bands,2026-W43,free_delivery,2702,809,0.2994078460399704
+Bengaluru,All Hour Bands,2026-W44,All Groups,5305,1512,0.28501413760603206
+Bengaluru,All Hour Bands,2026-W44,control,2623,722,0.2752573389248952
+Bengaluru,All Hour Bands,2026-W44,free_delivery,2682,790,0.29455630126771065
+Bengaluru,All Hour Bands,2026-W45,All Groups,5245,1546,0.2947569113441373
+Bengaluru,All Hour Bands,2026-W45,control,2535,740,0.29191321499013806
+Bengaluru,All Hour Bands,2026-W45,free_delivery,2710,806,0.2974169741697417
+Bengaluru,All Hour Bands,2026-W46,All Groups,5265,1512,0.28717948717948716
+Bengaluru,All Hour Bands,2026-W46,control,2615,722,0.27609942638623325
+Bengaluru,All Hour Bands,2026-W46,free_delivery,2650,790,0.2981132075471698
+Bengaluru,All Hour Bands,2026-W47,All Groups,970,59,0.060824742268041236
+Bengaluru,All Hour Bands,2026-W47,control,488,32,0.06557377049180328
+Bengaluru,All Hour Bands,2026-W47,free_delivery,482,27,0.056016597510373446
+Bengaluru,Night,All Weeks,All Groups,0,0,0.0
+Bengaluru,Night,All Weeks,control,0,0,0.0
+Bengaluru,Night,All Weeks,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W39,All Groups,0,0,0.0
+Bengaluru,Night,2026-W39,control,0,0,0.0
+Bengaluru,Night,2026-W39,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W40,All Groups,0,0,0.0
+Bengaluru,Night,2026-W40,control,0,0,0.0
+Bengaluru,Night,2026-W40,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W41,All Groups,0,0,0.0
+Bengaluru,Night,2026-W41,control,0,0,0.0
+Bengaluru,Night,2026-W41,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W42,All Groups,0,0,0.0
+Bengaluru,Night,2026-W42,control,0,0,0.0
+Bengaluru,Night,2026-W42,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W43,All Groups,0,0,0.0
+Bengaluru,Night,2026-W43,control,0,0,0.0
+Bengaluru,Night,2026-W43,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W44,All Groups,0,0,0.0
+Bengaluru,Night,2026-W44,control,0,0,0.0
+Bengaluru,Night,2026-W44,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W45,All Groups,0,0,0.0
+Bengaluru,Night,2026-W45,control,0,0,0.0
+Bengaluru,Night,2026-W45,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W46,All Groups,0,0,0.0
+Bengaluru,Night,2026-W46,control,0,0,0.0
+Bengaluru,Night,2026-W46,free_delivery,0,0,0.0
+Bengaluru,Night,2026-W47,All Groups,0,0,0.0
+Bengaluru,Night,2026-W47,control,0,0,0.0
+Bengaluru,Night,2026-W47,free_delivery,0,0,0.0
+Bengaluru,Early morning,All Weeks,All Groups,0,0,0.0
+Bengaluru,Early morning,All Weeks,control,0,0,0.0
+Bengaluru,Early morning,All Weeks,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W39,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W39,control,0,0,0.0
+Bengaluru,Early morning,2026-W39,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W40,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W40,control,0,0,0.0
+Bengaluru,Early morning,2026-W40,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W41,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W41,control,0,0,0.0
+Bengaluru,Early morning,2026-W41,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W42,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W42,control,0,0,0.0
+Bengaluru,Early morning,2026-W42,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W43,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W43,control,0,0,0.0
+Bengaluru,Early morning,2026-W43,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W44,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W44,control,0,0,0.0
+Bengaluru,Early morning,2026-W44,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W45,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W45,control,0,0,0.0
+Bengaluru,Early morning,2026-W45,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W46,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W46,control,0,0,0.0
+Bengaluru,Early morning,2026-W46,free_delivery,0,0,0.0
+Bengaluru,Early morning,2026-W47,All Groups,0,0,0.0
+Bengaluru,Early morning,2026-W47,control,0,0,0.0
+Bengaluru,Early morning,2026-W47,free_delivery,0,0,0.0
+Bengaluru,Day,All Weeks,All Groups,0,0,0.0
+Bengaluru,Day,All Weeks,control,0,0,0.0
+Bengaluru,Day,All Weeks,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W39,All Groups,0,0,0.0
+Bengaluru,Day,2026-W39,control,0,0,0.0
+Bengaluru,Day,2026-W39,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W40,All Groups,0,0,0.0
+Bengaluru,Day,2026-W40,control,0,0,0.0
+Bengaluru,Day,2026-W40,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W41,All Groups,0,0,0.0
+Bengaluru,Day,2026-W41,control,0,0,0.0
+Bengaluru,Day,2026-W41,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W42,All Groups,0,0,0.0
+Bengaluru,Day,2026-W42,control,0,0,0.0
+Bengaluru,Day,2026-W42,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W43,All Groups,0,0,0.0
+Bengaluru,Day,2026-W43,control,0,0,0.0
+Bengaluru,Day,2026-W43,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W44,All Groups,0,0,0.0
+Bengaluru,Day,2026-W44,control,0,0,0.0
+Bengaluru,Day,2026-W44,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W45,All Groups,0,0,0.0
+Bengaluru,Day,2026-W45,control,0,0,0.0
+Bengaluru,Day,2026-W45,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W46,All Groups,0,0,0.0
+Bengaluru,Day,2026-W46,control,0,0,0.0
+Bengaluru,Day,2026-W46,free_delivery,0,0,0.0
+Bengaluru,Day,2026-W47,All Groups,0,0,0.0
+Bengaluru,Day,2026-W47,control,0,0,0.0
+Bengaluru,Day,2026-W47,free_delivery,0,0,0.0
+Bengaluru,Late night,All Weeks,All Groups,0,0,0.0
+Bengaluru,Late night,All Weeks,control,0,0,0.0
+Bengaluru,Late night,All Weeks,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W39,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W39,control,0,0,0.0
+Bengaluru,Late night,2026-W39,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W40,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W40,control,0,0,0.0
+Bengaluru,Late night,2026-W40,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W41,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W41,control,0,0,0.0
+Bengaluru,Late night,2026-W41,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W42,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W42,control,0,0,0.0
+Bengaluru,Late night,2026-W42,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W43,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W43,control,0,0,0.0
+Bengaluru,Late night,2026-W43,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W44,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W44,control,0,0,0.0
+Bengaluru,Late night,2026-W44,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W45,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W45,control,0,0,0.0
+Bengaluru,Late night,2026-W45,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W46,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W46,control,0,0,0.0
+Bengaluru,Late night,2026-W46,free_delivery,0,0,0.0
+Bengaluru,Late night,2026-W47,All Groups,0,0,0.0
+Bengaluru,Late night,2026-W47,control,0,0,0.0
+Bengaluru,Late night,2026-W47,free_delivery,0,0,0.0
+Mumbai,All Hour Bands,All Weeks,All Groups,11284,9594,0.8502304147465438
+Mumbai,All Hour Bands,All Weeks,control,5589,4769,0.853283234925747
+Mumbai,All Hour Bands,All Weeks,free_delivery,5695,4825,0.8472344161545216
+Mumbai,All Hour Bands,2026-W39,All Groups,4277,1115,0.26069675005845216
+Mumbai,All Hour Bands,2026-W39,control,2083,514,0.24675948151704272
+Mumbai,All Hour Bands,2026-W39,free_delivery,2194,601,0.2739288969917958
+Mumbai,All Hour Bands,2026-W40,All Groups,4786,1441,0.30108650229837025
+Mumbai,All Hour Bands,2026-W40,control,2352,700,0.2976190476190476
+Mumbai,All Hour Bands,2026-W40,free_delivery,2434,741,0.3044371405094495
+Mumbai,All Hour Bands,2026-W41,All Groups,4771,1450,0.303919513728778
+Mumbai,All Hour Bands,2026-W41,control,2348,697,0.29684838160136284
+Mumbai,All Hour Bands,2026-W41,free_delivery,2423,753,0.31077177053239785
+Mumbai,All Hour Bands,2026-W42,All Groups,4763,1403,0.29456225068234304
+Mumbai,All Hour Bands,2026-W42,control,2309,694,0.30056301429190124
+Mumbai,All Hour Bands,2026-W42,free_delivery,2454,709,0.28891605541972293
+Mumbai,All Hour Bands,2026-W43,All Groups,4658,1397,0.29991412623443536
+Mumbai,All Hour Bands,2026-W43,control,2300,643,0.27956521739130435
+Mumbai,All Hour Bands,2026-W43,free_delivery,2358,754,0.3197625106022053
+Mumbai,All Hour Bands,2026-W44,All Groups,4765,1442,0.30262329485834205
+Mumbai,All Hour Bands,2026-W44,control,2311,691,0.29900475984422326
+Mumbai,All Hour Bands,2026-W44,free_delivery,2454,751,0.30603096984515077
+Mumbai,All Hour Bands,2026-W45,All Groups,4765,1439,0.30199370409234
+Mumbai,All Hour Bands,2026-W45,control,2359,684,0.28995337007206445
+Mumbai,All Hour Bands,2026-W45,free_delivery,2406,755,0.31379883624272653
+Mumbai,All Hour Bands,2026-W46,All Groups,4721,1394,0.2952764244863376
+Mumbai,All Hour Bands,2026-W46,control,2315,675,0.2915766738660907
+Mumbai,All Hour Bands,2026-W46,free_delivery,2406,719,0.29883624272651704
+Mumbai,All Hour Bands,2026-W47,All Groups,903,49,0.05426356589147287
+Mumbai,All Hour Bands,2026-W47,control,441,21,0.047619047619047616
+Mumbai,All Hour Bands,2026-W47,free_delivery,462,28,0.06060606060606061
+Mumbai,Night,All Weeks,All Groups,0,0,0.0
+Mumbai,Night,All Weeks,control,0,0,0.0
+Mumbai,Night,All Weeks,free_delivery,0,0,0.0
+Mumbai,Night,2026-W39,All Groups,0,0,0.0
+Mumbai,Night,2026-W39,control,0,0,0.0
+Mumbai,Night,2026-W39,free_delivery,0,0,0.0
+Mumbai,Night,2026-W40,All Groups,0,0,0.0
+Mumbai,Night,2026-W40,control,0,0,0.0
+Mumbai,Night,2026-W40,free_delivery,0,0,0.0
+Mumbai,Night,2026-W41,All Groups,0,0,0.0
+Mumbai,Night,2026-W41,control,0,0,0.0
+Mumbai,Night,2026-W41,free_delivery,0,0,0.0
+Mumbai,Night,2026-W42,All Groups,0,0,0.0
+Mumbai,Night,2026-W42,control,0,0,0.0
+Mumbai,Night,2026-W42,free_delivery,0,0,0.0
+Mumbai,Night,2026-W43,All Groups,0,0,0.0
+Mumbai,Night,2026-W43,control,0,0,0.0
+Mumbai,Night,2026-W43,free_delivery,0,0,0.0
+Mumbai,Night,2026-W44,All Groups,0,0,0.0
+Mumbai,Night,2026-W44,control,0,0,0.0
+Mumbai,Night,2026-W44,free_delivery,0,0,0.0
+Mumbai,Night,2026-W45,All Groups,0,0,0.0
+Mumbai,Night,2026-W45,control,0,0,0.0
+Mumbai,Night,2026-W45,free_delivery,0,0,0.0
+Mumbai,Night,2026-W46,All Groups,0,0,0.0
+Mumbai,Night,2026-W46,control,0,0,0.0
+Mumbai,Night,2026-W46,free_delivery,0,0,0.0
+Mumbai,Night,2026-W47,All Groups,0,0,0.0
+Mumbai,Night,2026-W47,control,0,0,0.0
+Mumbai,Night,2026-W47,free_delivery,0,0,0.0
+Mumbai,Early morning,All Weeks,All Groups,0,0,0.0
+Mumbai,Early morning,All Weeks,control,0,0,0.0
+Mumbai,Early morning,All Weeks,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W39,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W39,control,0,0,0.0
+Mumbai,Early morning,2026-W39,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W40,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W40,control,0,0,0.0
+Mumbai,Early morning,2026-W40,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W41,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W41,control,0,0,0.0
+Mumbai,Early morning,2026-W41,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W42,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W42,control,0,0,0.0
+Mumbai,Early morning,2026-W42,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W43,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W43,control,0,0,0.0
+Mumbai,Early morning,2026-W43,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W44,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W44,control,0,0,0.0
+Mumbai,Early morning,2026-W44,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W45,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W45,control,0,0,0.0
+Mumbai,Early morning,2026-W45,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W46,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W46,control,0,0,0.0
+Mumbai,Early morning,2026-W46,free_delivery,0,0,0.0
+Mumbai,Early morning,2026-W47,All Groups,0,0,0.0
+Mumbai,Early morning,2026-W47,control,0,0,0.0
+Mumbai,Early morning,2026-W47,free_delivery,0,0,0.0
+Mumbai,Day,All Weeks,All Groups,0,0,0.0
+Mumbai,Day,All Weeks,control,0,0,0.0
+Mumbai,Day,All Weeks,free_delivery,0,0,0.0
+Mumbai,Day,2026-W39,All Groups,0,0,0.0
+Mumbai,Day,2026-W39,control,0,0,0.0
+Mumbai,Day,2026-W39,free_delivery,0,0,0.0
+Mumbai,Day,2026-W40,All Groups,0,0,0.0
+Mumbai,Day,2026-W40,control,0,0,0.0
+Mumbai,Day,2026-W40,free_delivery,0,0,0.0
+Mumbai,Day,2026-W41,All Groups,0,0,0.0
+Mumbai,Day,2026-W41,control,0,0,0.0
+Mumbai,Day,2026-W41,free_delivery,0,0,0.0
+Mumbai,Day,2026-W42,All Groups,0,0,0.0
+Mumbai,Day,2026-W42,control,0,0,0.0
+Mumbai,Day,2026-W42,free_delivery,0,0,0.0
+Mumbai,Day,2026-W43,All Groups,0,0,0.0
+Mumbai,Day,2026-W43,control,0,0,0.0
+Mumbai,Day,2026-W43,free_delivery,0,0,0.0
+Mumbai,Day,2026-W44,All Groups,0,0,0.0
+Mumbai,Day,2026-W44,control,0,0,0.0
+Mumbai,Day,2026-W44,free_delivery,0,0,0.0
+Mumbai,Day,2026-W45,All Groups,0,0,0.0
+Mumbai,Day,2026-W45,control,0,0,0.0
+Mumbai,Day,2026-W45,free_delivery,0,0,0.0
+Mumbai,Day,2026-W46,All Groups,0,0,0.0
+Mumbai,Day,2026-W46,control,0,0,0.0
+Mumbai,Day,2026-W46,free_delivery,0,0,0.0
+Mumbai,Day,2026-W47,All Groups,0,0,0.0
+Mumbai,Day,2026-W47,control,0,0,0.0
+Mumbai,Day,2026-W47,free_delivery,0,0,0.0
+Mumbai,Late night,All Weeks,All Groups,0,0,0.0
+Mumbai,Late night,All Weeks,control,0,0,0.0
+Mumbai,Late night,All Weeks,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W39,All Groups,0,0,0.0
+Mumbai,Late night,2026-W39,control,0,0,0.0
+Mumbai,Late night,2026-W39,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W40,All Groups,0,0,0.0
+Mumbai,Late night,2026-W40,control,0,0,0.0
+Mumbai,Late night,2026-W40,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W41,All Groups,0,0,0.0
+Mumbai,Late night,2026-W41,control,0,0,0.0
+Mumbai,Late night,2026-W41,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W42,All Groups,0,0,0.0
+Mumbai,Late night,2026-W42,control,0,0,0.0
+Mumbai,Late night,2026-W42,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W43,All Groups,0,0,0.0
+Mumbai,Late night,2026-W43,control,0,0,0.0
+Mumbai,Late night,2026-W43,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W44,All Groups,0,0,0.0
+Mumbai,Late night,2026-W44,control,0,0,0.0
+Mumbai,Late night,2026-W44,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W45,All Groups,0,0,0.0
+Mumbai,Late night,2026-W45,control,0,0,0.0
+Mumbai,Late night,2026-W45,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W46,All Groups,0,0,0.0
+Mumbai,Late night,2026-W46,control,0,0,0.0
+Mumbai,Late night,2026-W46,free_delivery,0,0,0.0
+Mumbai,Late night,2026-W47,All Groups,0,0,0.0
+Mumbai,Late night,2026-W47,control,0,0,0.0
+Mumbai,Late night,2026-W47,free_delivery,0,0,0.0
+Gurugram,All Hour Bands,All Weeks,All Groups,6776,5711,0.842827626918536
+Gurugram,All Hour Bands,All Weeks,control,3424,2872,0.8387850467289719
+Gurugram,All Hour Bands,All Weeks,free_delivery,3352,2839,0.8469570405727923
+Gurugram,All Hour Bands,2026-W39,All Groups,2493,644,0.2583233052547132
+Gurugram,All Hour Bands,2026-W39,control,1213,296,0.24402308326463315
+Gurugram,All Hour Bands,2026-W39,free_delivery,1280,348,0.271875
+Gurugram,All Hour Bands,2026-W40,All Groups,2792,784,0.2808022922636103
+Gurugram,All Hour Bands,2026-W40,control,1379,382,0.27701232777374907
+Gurugram,All Hour Bands,2026-W40,free_delivery,1413,402,0.28450106157112526
+Gurugram,All Hour Bands,2026-W41,All Groups,2795,856,0.3062611806797853
+Gurugram,All Hour Bands,2026-W41,control,1407,420,0.29850746268656714
+Gurugram,All Hour Bands,2026-W41,free_delivery,1388,436,0.31412103746397696
+Gurugram,All Hour Bands,2026-W42,All Groups,2776,824,0.2968299711815562
+Gurugram,All Hour Bands,2026-W42,control,1388,395,0.2845821325648415
+Gurugram,All Hour Bands,2026-W42,free_delivery,1388,429,0.3090778097982709
+Gurugram,All Hour Bands,2026-W43,All Groups,2735,823,0.30091407678244975
+Gurugram,All Hour Bands,2026-W43,control,1372,403,0.29373177842565595
+Gurugram,All Hour Bands,2026-W43,free_delivery,1363,420,0.30814380044020545
+Gurugram,All Hour Bands,2026-W44,All Groups,2871,829,0.2887495646116336
+Gurugram,All Hour Bands,2026-W44,control,1447,404,0.2791983413959917
+Gurugram,All Hour Bands,2026-W44,free_delivery,1424,425,0.2984550561797753
+Gurugram,All Hour Bands,2026-W45,All Groups,2753,833,0.30257900472212135
+Gurugram,All Hour Bands,2026-W45,control,1366,410,0.3001464128843338
+Gurugram,All Hour Bands,2026-W45,free_delivery,1387,423,0.3049747656813266
+Gurugram,All Hour Bands,2026-W46,All Groups,2748,781,0.2842066957787482
+Gurugram,All Hour Bands,2026-W46,control,1370,378,0.2759124087591241
+Gurugram,All Hour Bands,2026-W46,free_delivery,1378,403,0.29245283018867924
+Gurugram,All Hour Bands,2026-W47,All Groups,546,24,0.04395604395604396
+Gurugram,All Hour Bands,2026-W47,control,284,12,0.04225352112676056
+Gurugram,All Hour Bands,2026-W47,free_delivery,262,12,0.04580152671755725
+Gurugram,Night,All Weeks,All Groups,0,0,0.0
+Gurugram,Night,All Weeks,control,0,0,0.0
+Gurugram,Night,All Weeks,free_delivery,0,0,0.0
+Gurugram,Night,2026-W39,All Groups,0,0,0.0
+Gurugram,Night,2026-W39,control,0,0,0.0
+Gurugram,Night,2026-W39,free_delivery,0,0,0.0
+Gurugram,Night,2026-W40,All Groups,0,0,0.0
+Gurugram,Night,2026-W40,control,0,0,0.0
+Gurugram,Night,2026-W40,free_delivery,0,0,0.0
+Gurugram,Night,2026-W41,All Groups,0,0,0.0
+Gurugram,Night,2026-W41,control,0,0,0.0
+Gurugram,Night,2026-W41,free_delivery,0,0,0.0
+Gurugram,Night,2026-W42,All Groups,0,0,0.0
+Gurugram,Night,2026-W42,control,0,0,0.0
+Gurugram,Night,2026-W42,free_delivery,0,0,0.0
+Gurugram,Night,2026-W43,All Groups,0,0,0.0
+Gurugram,Night,2026-W43,control,0,0,0.0
+Gurugram,Night,2026-W43,free_delivery,0,0,0.0
+Gurugram,Night,2026-W44,All Groups,0,0,0.0
+Gurugram,Night,2026-W44,control,0,0,0.0
+Gurugram,Night,2026-W44,free_delivery,0,0,0.0
+Gurugram,Night,2026-W45,All Groups,0,0,0.0
+Gurugram,Night,2026-W45,control,0,0,0.0
+Gurugram,Night,2026-W45,free_delivery,0,0,0.0
+Gurugram,Night,2026-W46,All Groups,0,0,0.0
+Gurugram,Night,2026-W46,control,0,0,0.0
+Gurugram,Night,2026-W46,free_delivery,0,0,0.0
+Gurugram,Night,2026-W47,All Groups,0,0,0.0
+Gurugram,Night,2026-W47,control,0,0,0.0
+Gurugram,Night,2026-W47,free_delivery,0,0,0.0
+Gurugram,Early morning,All Weeks,All Groups,0,0,0.0
+Gurugram,Early morning,All Weeks,control,0,0,0.0
+Gurugram,Early morning,All Weeks,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W39,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W39,control,0,0,0.0
+Gurugram,Early morning,2026-W39,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W40,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W40,control,0,0,0.0
+Gurugram,Early morning,2026-W40,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W41,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W41,control,0,0,0.0
+Gurugram,Early morning,2026-W41,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W42,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W42,control,0,0,0.0
+Gurugram,Early morning,2026-W42,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W43,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W43,control,0,0,0.0
+Gurugram,Early morning,2026-W43,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W44,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W44,control,0,0,0.0
+Gurugram,Early morning,2026-W44,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W45,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W45,control,0,0,0.0
+Gurugram,Early morning,2026-W45,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W46,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W46,control,0,0,0.0
+Gurugram,Early morning,2026-W46,free_delivery,0,0,0.0
+Gurugram,Early morning,2026-W47,All Groups,0,0,0.0
+Gurugram,Early morning,2026-W47,control,0,0,0.0
+Gurugram,Early morning,2026-W47,free_delivery,0,0,0.0
+Gurugram,Day,All Weeks,All Groups,0,0,0.0
+Gurugram,Day,All Weeks,control,0,0,0.0
+Gurugram,Day,All Weeks,free_delivery,0,0,0.0
+Gurugram,Day,2026-W39,All Groups,0,0,0.0
+Gurugram,Day,2026-W39,control,0,0,0.0
+Gurugram,Day,2026-W39,free_delivery,0,0,0.0
+Gurugram,Day,2026-W40,All Groups,0,0,0.0
+Gurugram,Day,2026-W40,control,0,0,0.0
+Gurugram,Day,2026-W40,free_delivery,0,0,0.0
+Gurugram,Day,2026-W41,All Groups,0,0,0.0
+Gurugram,Day,2026-W41,control,0,0,0.0
+Gurugram,Day,2026-W41,free_delivery,0,0,0.0
+Gurugram,Day,2026-W42,All Groups,0,0,0.0
+Gurugram,Day,2026-W42,control,0,0,0.0
+Gurugram,Day,2026-W42,free_delivery,0,0,0.0
+Gurugram,Day,2026-W43,All Groups,0,0,0.0
+Gurugram,Day,2026-W43,control,0,0,0.0
+Gurugram,Day,2026-W43,free_delivery,0,0,0.0
+Gurugram,Day,2026-W44,All Groups,0,0,0.0
+Gurugram,Day,2026-W44,control,0,0,0.0
+Gurugram,Day,2026-W44,free_delivery,0,0,0.0
+Gurugram,Day,2026-W45,All Groups,0,0,0.0
+Gurugram,Day,2026-W45,control,0,0,0.0
+Gurugram,Day,2026-W45,free_delivery,0,0,0.0
+Gurugram,Day,2026-W46,All Groups,0,0,0.0
+Gurugram,Day,2026-W46,control,0,0,0.0
+Gurugram,Day,2026-W46,free_delivery,0,0,0.0
+Gurugram,Day,2026-W47,All Groups,0,0,0.0
+Gurugram,Day,2026-W47,control,0,0,0.0
+Gurugram,Day,2026-W47,free_delivery,0,0,0.0
+Gurugram,Late night,All Weeks,All Groups,0,0,0.0
+Gurugram,Late night,All Weeks,control,0,0,0.0
+Gurugram,Late night,All Weeks,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W39,All Groups,0,0,0.0
+Gurugram,Late night,2026-W39,control,0,0,0.0
+Gurugram,Late night,2026-W39,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W40,All Groups,0,0,0.0
+Gurugram,Late night,2026-W40,control,0,0,0.0
+Gurugram,Late night,2026-W40,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W41,All Groups,0,0,0.0
+Gurugram,Late night,2026-W41,control,0,0,0.0
+Gurugram,Late night,2026-W41,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W42,All Groups,0,0,0.0
+Gurugram,Late night,2026-W42,control,0,0,0.0
+Gurugram,Late night,2026-W42,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W43,All Groups,0,0,0.0
+Gurugram,Late night,2026-W43,control,0,0,0.0
+Gurugram,Late night,2026-W43,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W44,All Groups,0,0,0.0
+Gurugram,Late night,2026-W44,control,0,0,0.0
+Gurugram,Late night,2026-W44,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W45,All Groups,0,0,0.0
+Gurugram,Late night,2026-W45,control,0,0,0.0
+Gurugram,Late night,2026-W45,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W46,All Groups,0,0,0.0
+Gurugram,Late night,2026-W46,control,0,0,0.0
+Gurugram,Late night,2026-W46,free_delivery,0,0,0.0
+Gurugram,Late night,2026-W47,All Groups,0,0,0.0
+Gurugram,Late night,2026-W47,control,0,0,0.0
+Gurugram,Late night,2026-W47,free_delivery,0,0,0.0
+Hyderabad,All Hour Bands,All Weeks,All Groups,6702,5619,0.8384064458370636
+Hyderabad,All Hour Bands,All Weeks,control,3346,2801,0.8371189479976091
+Hyderabad,All Hour Bands,All Weeks,free_delivery,3356,2818,0.8396901072705601
+Hyderabad,All Hour Bands,2026-W39,All Groups,2466,679,0.2753446877534469
+Hyderabad,All Hour Bands,2026-W39,control,1217,320,0.2629416598192276
+Hyderabad,All Hour Bands,2026-W39,free_delivery,1249,359,0.28742994395516414
+Hyderabad,All Hour Bands,2026-W40,All Groups,2812,835,0.29694167852062586
+Hyderabad,All Hour Bands,2026-W40,control,1375,425,0.3090909090909091
+Hyderabad,All Hour Bands,2026-W40,free_delivery,1437,410,0.28531663187195544
+Hyderabad,All Hour Bands,2026-W41,All Groups,2780,822,0.2956834532374101
+Hyderabad,All Hour Bands,2026-W41,control,1403,415,0.29579472558802566
+Hyderabad,All Hour Bands,2026-W41,free_delivery,1377,407,0.29557007988380535
+Hyderabad,All Hour Bands,2026-W42,All Groups,2742,804,0.29321663019693656
+Hyderabad,All Hour Bands,2026-W42,control,1400,401,0.2864285714285714
+Hyderabad,All Hour Bands,2026-W42,free_delivery,1342,403,0.30029806259314457
+Hyderabad,All Hour Bands,2026-W43,All Groups,2715,773,0.2847145488029466
+Hyderabad,All Hour Bands,2026-W43,control,1393,388,0.2785355348169419
+Hyderabad,All Hour Bands,2026-W43,free_delivery,1322,385,0.29122541603630864
+Hyderabad,All Hour Bands,2026-W44,All Groups,2734,794,0.2904169714703731
+Hyderabad,All Hour Bands,2026-W44,control,1359,419,0.3083149374540103
+Hyderabad,All Hour Bands,2026-W44,free_delivery,1375,375,0.2727272727272727
+Hyderabad,All Hour Bands,2026-W45,All Groups,2704,772,0.28550295857988167
+Hyderabad,All Hour Bands,2026-W45,control,1342,394,0.293591654247392
+Hyderabad,All Hour Bands,2026-W45,free_delivery,1362,378,0.2775330396475771
+Hyderabad,All Hour Bands,2026-W46,All Groups,2768,801,0.289378612716763
+Hyderabad,All Hour Bands,2026-W46,control,1428,443,0.31022408963585435
+Hyderabad,All Hour Bands,2026-W46,free_delivery,1340,358,0.2671641791044776
+Hyderabad,All Hour Bands,2026-W47,All Groups,555,23,0.04144144144144144
+Hyderabad,All Hour Bands,2026-W47,control,268,5,0.018656716417910446
+Hyderabad,All Hour Bands,2026-W47,free_delivery,287,18,0.0627177700348432
+Hyderabad,Night,All Weeks,All Groups,0,0,0.0
+Hyderabad,Night,All Weeks,control,0,0,0.0
+Hyderabad,Night,All Weeks,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W39,All Groups,0,0,0.0
+Hyderabad,Night,2026-W39,control,0,0,0.0
+Hyderabad,Night,2026-W39,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W40,All Groups,0,0,0.0
+Hyderabad,Night,2026-W40,control,0,0,0.0
+Hyderabad,Night,2026-W40,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W41,All Groups,0,0,0.0
+Hyderabad,Night,2026-W41,control,0,0,0.0
+Hyderabad,Night,2026-W41,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W42,All Groups,0,0,0.0
+Hyderabad,Night,2026-W42,control,0,0,0.0
+Hyderabad,Night,2026-W42,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W43,All Groups,0,0,0.0
+Hyderabad,Night,2026-W43,control,0,0,0.0
+Hyderabad,Night,2026-W43,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W44,All Groups,0,0,0.0
+Hyderabad,Night,2026-W44,control,0,0,0.0
+Hyderabad,Night,2026-W44,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W45,All Groups,0,0,0.0
+Hyderabad,Night,2026-W45,control,0,0,0.0
+Hyderabad,Night,2026-W45,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W46,All Groups,0,0,0.0
+Hyderabad,Night,2026-W46,control,0,0,0.0
+Hyderabad,Night,2026-W46,free_delivery,0,0,0.0
+Hyderabad,Night,2026-W47,All Groups,0,0,0.0
+Hyderabad,Night,2026-W47,control,0,0,0.0
+Hyderabad,Night,2026-W47,free_delivery,0,0,0.0
+Hyderabad,Early morning,All Weeks,All Groups,0,0,0.0
+Hyderabad,Early morning,All Weeks,control,0,0,0.0
+Hyderabad,Early morning,All Weeks,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W39,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W39,control,0,0,0.0
+Hyderabad,Early morning,2026-W39,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W40,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W40,control,0,0,0.0
+Hyderabad,Early morning,2026-W40,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W41,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W41,control,0,0,0.0
+Hyderabad,Early morning,2026-W41,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W42,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W42,control,0,0,0.0
+Hyderabad,Early morning,2026-W42,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W43,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W43,control,0,0,0.0
+Hyderabad,Early morning,2026-W43,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W44,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W44,control,0,0,0.0
+Hyderabad,Early morning,2026-W44,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W45,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W45,control,0,0,0.0
+Hyderabad,Early morning,2026-W45,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W46,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W46,control,0,0,0.0
+Hyderabad,Early morning,2026-W46,free_delivery,0,0,0.0
+Hyderabad,Early morning,2026-W47,All Groups,0,0,0.0
+Hyderabad,Early morning,2026-W47,control,0,0,0.0
+Hyderabad,Early morning,2026-W47,free_delivery,0,0,0.0
+Hyderabad,Day,All Weeks,All Groups,0,0,0.0
+Hyderabad,Day,All Weeks,control,0,0,0.0
+Hyderabad,Day,All Weeks,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W39,All Groups,0,0,0.0
+Hyderabad,Day,2026-W39,control,0,0,0.0
+Hyderabad,Day,2026-W39,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W40,All Groups,0,0,0.0
+Hyderabad,Day,2026-W40,control,0,0,0.0
+Hyderabad,Day,2026-W40,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W41,All Groups,0,0,0.0
+Hyderabad,Day,2026-W41,control,0,0,0.0
+Hyderabad,Day,2026-W41,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W42,All Groups,0,0,0.0
+Hyderabad,Day,2026-W42,control,0,0,0.0
+Hyderabad,Day,2026-W42,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W43,All Groups,0,0,0.0
+Hyderabad,Day,2026-W43,control,0,0,0.0
+Hyderabad,Day,2026-W43,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W44,All Groups,0,0,0.0
+Hyderabad,Day,2026-W44,control,0,0,0.0
+Hyderabad,Day,2026-W44,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W45,All Groups,0,0,0.0
+Hyderabad,Day,2026-W45,control,0,0,0.0
+Hyderabad,Day,2026-W45,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W46,All Groups,0,0,0.0
+Hyderabad,Day,2026-W46,control,0,0,0.0
+Hyderabad,Day,2026-W46,free_delivery,0,0,0.0
+Hyderabad,Day,2026-W47,All Groups,0,0,0.0
+Hyderabad,Day,2026-W47,control,0,0,0.0
+Hyderabad,Day,2026-W47,free_delivery,0,0,0.0
+Hyderabad,Late night,All Weeks,All Groups,0,0,0.0
+Hyderabad,Late night,All Weeks,control,0,0,0.0
+Hyderabad,Late night,All Weeks,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W39,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W39,control,0,0,0.0
+Hyderabad,Late night,2026-W39,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W40,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W40,control,0,0,0.0
+Hyderabad,Late night,2026-W40,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W41,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W41,control,0,0,0.0
+Hyderabad,Late night,2026-W41,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W42,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W42,control,0,0,0.0
+Hyderabad,Late night,2026-W42,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W43,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W43,control,0,0,0.0
+Hyderabad,Late night,2026-W43,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W44,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W44,control,0,0,0.0
+Hyderabad,Late night,2026-W44,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W45,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W45,control,0,0,0.0
+Hyderabad,Late night,2026-W45,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W46,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W46,control,0,0,0.0
+Hyderabad,Late night,2026-W46,free_delivery,0,0,0.0
+Hyderabad,Late night,2026-W47,All Groups,0,0,0.0
+Hyderabad,Late night,2026-W47,control,0,0,0.0
+Hyderabad,Late night,2026-W47,free_delivery,0,0,0.0
